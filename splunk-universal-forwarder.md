@@ -1,4 +1,4 @@
-🛡️ Splunk SIEM Home Lab: Universal Forwarder Ingestion & Log Gap Verification
+# 🛡️ Splunk SIEM Home Lab: Universal Forwarder Ingestion & Log Gap Verification
 
 ## Overview
 This lab documents deploying the Splunk Universal Forwarder (`v10.6.1.1`) to ship custom firewall log files over TCP port `9997` and executing Search Processing Language (SPL) gap-verification and host-heartbeat checks to ensure continuous SIEM visibility.
