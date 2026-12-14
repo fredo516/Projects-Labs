@@ -16,10 +16,16 @@ Practical routing and security labs built in **VMware Workstation** on a VM-Seri
 
 ## Lab Index
 
-1. **Base Setup (`Initial-working-lab.md`)** — VMware network mapping, security zones, and static default routing.
-2. **RIP Routing (`rip-palo-alto.md`)** — Dynamic route advertisement across virtual routers using RIP.
-3. **OSPF Routing (`ospf-palo-alto.md` & `ospf-palo-alto.pdf`)** — Area `0.0.0.0` adjacency between `default` and `VR-R1`, passive loopbacks, and default route filtering.
-4. **App-ID & Policy Control (`app-id-palo-alto.md`)** — Interzone security rules, dynamic Application Filters, nested Application Groups, and Application Override verification.
+1. **[Base Setup](Initial-working-lab.md)** — VMware network mapping, security zones, and static default routing.
+2. **[RIP Routing](rip-palo-alto.md)** — Dynamic route advertisement across virtual routers using RIP.
+3. **[OSPF Routing](ospf-palo-alto.md)** ([PDF Walkthrough](ospf-palo-alto.pdf)) — Area `0.0.0.0` adjacency between `default` and `VR-R1`, passive loopbacks, and default route filtering.
+4. **[App-ID & Policy Control](app-id-palo-alto.md)** — Interzone security rules, dynamic Application Filters, nested Application Groups, and Application Override verification.
+
+## Core Skills Covered
+
+* **Layer 3 Routing:** Multi-VR isolation, OSPF neighbor states, passive interfaces, and route-table verification.
+* **Layer 7 Enforcement:** Dynamic App-ID blocking (`MyFilter`), nested object groups, and port-based Application Override (`TCP/80` -> `ssh`).
+* **Troubleshooting:** Resolving `interzone-default` drops, `application-default` port mismatches, and verifying live dataplane flows via CLI (`show session all`).
 
 ## Core Skills Covered
 
